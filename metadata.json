@@ -1,0 +1,6 @@
+{
+  "name": "SimeonJr YouTube Factory",
+  "description": "Automated multi-niche AI video creation, 10-factor monetisation intelligence, policy compliance auditing, and download platform. Ideas in. Videos out.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
